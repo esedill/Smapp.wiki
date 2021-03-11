@@ -1,1 +1,1 @@
-Use-Case Diagram
+![Use Case 1](https://raw.githubusercontent.com/esedill/Smapp/main/Smapp%201st%20Use%20case.png)
