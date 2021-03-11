@@ -12,3 +12,5 @@
 |8|Post Pics |High| None|
 |9|Post Video |High| None |
 |10|Post Text |High| None|
+|11|Like Posts |High| None|
+|10|Share Posts |High| None|
